@@ -1,2 +1,2 @@
 # optimiz-uni
-A
+An optimizer for alot of programs.
